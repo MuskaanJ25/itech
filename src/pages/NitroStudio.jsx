@@ -48,12 +48,12 @@ function NitroStudio() {
                 <Card.Header>Key Capabilities</Card.Header>
                 <Card.Body>
                   <ListGroup variant="flush">
-                    <ListGroup.Item>✅ Visual Application Builder</ListGroup.Item>
-                    <ListGroup.Item>✅ Pre-Built Business Templates</ListGroup.Item>
-                    <ListGroup.Item>✅ Custom Workflow Designer</ListGroup.Item>
-                    <ListGroup.Item>✅ Real-Time Dashboards & Reporting</ListGroup.Item>
-                    <ListGroup.Item>✅ Mobile-Responsive Applications</ListGroup.Item>
-                    <ListGroup.Item>✅ Integration with Microsoft 365</ListGroup.Item>
+                    <ListGroup.Item>Visual Application Builder</ListGroup.Item>
+                    <ListGroup.Item>Pre-Built Business Templates</ListGroup.Item>
+                    <ListGroup.Item>Custom Workflow Designer</ListGroup.Item>
+                    <ListGroup.Item>Real-Time Dashboards & Reporting</ListGroup.Item>
+                    <ListGroup.Item>Mobile-Responsive Applications</ListGroup.Item>
+                    <ListGroup.Item>Integration with Microsoft 365</ListGroup.Item>
                   </ListGroup>
                 </Card.Body>
               </Card>
@@ -78,11 +78,11 @@ function NitroStudio() {
                     Leverage the full power of Microsoft's cloud infrastructure with SharePoint Online integration.
                   </p>
                   <ul className="list-unstyled">
-                    <li className="mb-2">🚀 Automatic updates and latest features</li>
-                    <li className="mb-2">🌍 Access from anywhere, any device</li>
-                    <li className="mb-2">🔒 Microsoft's enterprise security infrastructure</li>
-                    <li className="mb-2">📊 Built-in analytics and insights</li>
-                    <li className="mb-2">♾️ Scalable to organizational needs</li>
+                    <li className="mb-2">Automatic updates and latest features</li>
+                    <li className="mb-2">Access from anywhere, any device</li>
+                    <li className="mb-2">Microsoft's enterprise security infrastructure</li>
+                    <li className="mb-2">Built-in analytics and insights</li>
+                    <li className="mb-2">Scalable to organizational needs</li>
                   </ul>
                 </Col>
                 <Col xs={12} lg={6}>
@@ -106,11 +106,11 @@ function NitroStudio() {
                     Maintain complete control over your SharePoint environment with on-premises deployment.
                   </p>
                   <ul className="list-unstyled">
-                    <li className="mb-2">🏢 Data remains within your infrastructure</li>
-                    <li className="mb-2">⚙️ Full customization capabilities</li>
-                    <li className="mb-2">📋 Complete compliance with data sovereignty</li>
-                    <li className="mb-2">🔍 Deep integration with legacy systems</li>
-                    <li className="mb-2">🎯 Custom upgrade schedules</li>
+                    <li className="mb-2">Data remains within your infrastructure</li>
+                    <li className="mb-2">Full customization capabilities</li>
+                    <li className="mb-2">Complete compliance with data sovereignty</li>
+                    <li className="mb-2">Deep integration with legacy systems</li>
+                    <li className="mb-2">Custom upgrade schedules</li>
                   </ul>
                 </Col>
                 <Col xs={12} lg={6}>

@@ -17,7 +17,7 @@ function Home() {
             <Col xs={12} lg={7} className="text-center text-lg-start">
               <h1 className="mb-3">Secure Business Application Platforms</h1>
               <p className="mb-4">
-                27 years of expertise delivering no-code/low-code business solutions trusted by US departments, 
+                27 years of expertise delivering no-code/low-code business solutions trusted by US departments,
                 banks, and military organizations across California and beyond.
               </p>
               <div className="d-flex flex-column flex-sm-row gap-2 justify-content-center justify-content-lg-start">
@@ -64,7 +64,7 @@ function Home() {
             <Col xs={12} md={6} lg={3} className="mb-3">
               <Card className="trust-card text-center">
                 <Card.Body>
-                  <h5 className="text-primary mb-3">🏛️ US Departments</h5>
+                  <h5 className="text-primary mb-3">US Departments</h5>
                   <p className="small text-muted">Trusted by various US government departments for secure, compliant solutions.</p>
                 </Card.Body>
               </Card>
@@ -72,7 +72,7 @@ function Home() {
             <Col xs={12} md={6} lg={3} className="mb-3">
               <Card className="trust-card text-center">
                 <Card.Body>
-                  <h5 className="text-primary mb-3">🏦 Financial Institutions</h5>
+                  <h5 className="text-primary mb-3">Financial Institutions</h5>
                   <p className="small text-muted">Banks and financial services rely on our secure data handling and compliance.</p>
                 </Card.Body>
               </Card>
@@ -80,7 +80,7 @@ function Home() {
             <Col xs={12} md={6} lg={3} className="mb-3">
               <Card className="trust-card text-center">
                 <Card.Body>
-                  <h5 className="text-primary mb-3">🎖️ Military & Defense</h5>
+                  <h5 className="text-primary mb-3">Military & Defense</h5>
                   <p className="small text-muted">Military organizations trust our platforms for critical operations.</p>
                 </Card.Body>
               </Card>
@@ -88,7 +88,7 @@ function Home() {
             <Col xs={12} md={6} lg={3} className="mb-3">
               <Card className="trust-card text-center">
                 <Card.Body>
-                  <h5 className="text-primary mb-3">✓ SOC 2 & HIPAA</h5>
+                  <h5 className="text-primary mb-3">SOC 2 & HIPAA</h5>
                   <p className="small text-muted">Compliant frameworks for regulated industry requirements.</p>
                 </Card.Body>
               </Card>
@@ -108,11 +108,11 @@ function Home() {
             <Col xs={12} lg={6} className="mb-4 mb-lg-0">
               <h3 className="h4 mb-3">Build Applications Without Code</h3>
               <ul className="list-unstyled">
-                <li className="mb-2">✅ SharePoint On-Premises & Online Support</li>
-                <li className="mb-2">✅ Drag-and-Drop Application Builder</li>
-                <li className="mb-2">✅ Pre-built Templates & Components</li>
-                <li className="mb-2">✅ Enterprise-Grade Governance</li>
-                <li className="mb-2">✅ Role-Based Access Control</li>
+                <li className="mb-2">SharePoint On-Premises & Online Support</li>
+                <li className="mb-2">Drag-and-Drop Application Builder</li>
+                <li className="mb-2">Pre-built Templates & Components</li>
+                <li className="mb-2">Enterprise-Grade Governance</li>
+                <li className="mb-2">Role-Based Access Control</li>
               </ul>
               <Button as={Link} to="/nitro-studio" variant="primary" className="mt-3">
                 Learn More →
@@ -191,9 +191,9 @@ function Home() {
                   <h4 className="h4 mb-3">Shared Azure Hosting</h4>
                   <p className="small mb-3">Cost-effective solution with managed infrastructure</p>
                   <ul className="small list-unstyled mb-3">
-                    <li>• Lower upfront costs</li>
-                    <li>• Automatic scaling</li>
-                    <li>• Managed security updates</li>
+                    <li>Lower upfront costs</li>
+                    <li>Automatic scaling</li>
+                    <li>Managed security updates</li>
                   </ul>
                   <Button as={Link} to="/hosting" variant="primary" size="sm">
                     Learn More
@@ -207,9 +207,9 @@ function Home() {
                   <h4 className="h4 mb-3">Dedicated Azure Hosting</h4>
                   <p className="small mb-3">High-performance environment with full control</p>
                   <ul className="small list-unstyled mb-3">
-                    <li>• Dedicated resources</li>
-                    <li>• Custom configurations</li>
-                    <li>• Enhanced data residency control</li>
+                    <li>Dedicated resources</li>
+                    <li>Custom configurations</li>
+                    <li>Enhanced data residency control</li>
                   </ul>
                   <Button as={Link} to="/hosting" variant="primary" size="sm">
                     Learn More
@@ -234,28 +234,28 @@ function Home() {
                 <Accordion.Item eventKey="0">
                   <Accordion.Header>SharePoint Upgrades & Migrations</Accordion.Header>
                   <Accordion.Body>
-                    Expert guidance for upgrading SharePoint versions and migrating on-premises deployments to SharePoint Online, 
+                    Expert guidance for upgrading SharePoint versions and migrating on-premises deployments to SharePoint Online,
                     ensuring data integrity, permissions preservation, and business continuity.
                   </Accordion.Body>
                 </Accordion.Item>
                 <Accordion.Item eventKey="1">
                   <Accordion.Header>Azure Modernization</Accordion.Header>
                   <Accordion.Body>
-                    Transform legacy applications into modern, cloud-native solutions leveraging Azure services for better 
+                    Transform legacy applications into modern, cloud-native solutions leveraging Azure services for better
                     scalability, security, and cost-efficiency.
                   </Accordion.Body>
                 </Accordion.Item>
                 <Accordion.Item eventKey="2">
                   <Accordion.Header>Zero-Downtime Migration Strategies</Accordion.Header>
                   <Accordion.Body>
-                    Our proven methodologies ensure your business operations continue seamlessly throughout the migration 
+                    Our proven methodologies ensure your business operations continue seamlessly throughout the migration
                     process with comprehensive testing and rollback procedures.
                   </Accordion.Body>
                 </Accordion.Item>
                 <Accordion.Item eventKey="3">
                   <Accordion.Header>Post-Migration Support</Accordion.Header>
                   <Accordion.Body>
-                    Ongoing support and optimization services after migration to ensure your new environment performs 
+                    Ongoing support and optimization services after migration to ensure your new environment performs
                     optimally and delivers maximum value.
                   </Accordion.Body>
                 </Accordion.Item>
@@ -280,28 +280,53 @@ function Home() {
           <Row>
             <Col xs={12} sm={6} md={3} className="mb-4">
               <div className="security-feature">
-                <div className="security-icon">🔒</div>
+                <div className="security-icon">
+                  <div className="display-4 text-primary mb-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="currentColor" viewBox="0 0 16 16">
+                      <path d="M8 1a2 2 0 0 1 2 2v4H6V3a2 2 0 0 1 2-2zm3 6V3a3 3 0 0 0-6 0v4a2 2 0 0 0-2 2v5a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"/>
+                    </svg>
+                  </div>
+                </div>
                 <h5 className="h6">End-to-End Encryption</h5>
                 <p className="small text-muted">Data encrypted at rest and in transit</p>
               </div>
             </Col>
             <Col xs={12} sm={6} md={3} className="mb-4">
               <div className="security-feature">
-                <div className="security-icon">🌍</div>
+                <div className="security-icon">
+                  <div className="display-4 text-primary mb-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="currentColor" viewBox="0 0 16 16">
+                      <path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0zM4.5 7.5a.5.5 0 0 0 0 1h5.793l-2.147 2.146a.5.5 0 0 0 .708.708l3-3a.5.5 0 0 0 0-.708l-3-3a.5.5 0 1 0-.708.708L10.293 7.5H4.5z"/>
+                    </svg>
+                  </div>
+                </div>
                 <h5 className="h6">Data Residency</h5>
                 <p className="small text-muted">Control where your data is stored</p>
               </div>
             </Col>
             <Col xs={12} sm={6} md={3} className="mb-4">
               <div className="security-feature">
-                <div className="security-icon">🛡️</div>
+                <div className="security-icon">
+                  <div className="display-4 text-primary mb-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="currentColor" viewBox="0 0 16 16">
+                      <path d="M8 0c-.69 0-1.843.265-2.928.56-1.11.3-2.229.655-2.887.87a1.54 1.54 0 0 0-1.044 1.262c-.596 4.477.787 7.795 2.465 9.99a11.775 11.775 0 0 0 2.517 2.453 7.159 7.159 0 0 0 1.048.625c.28.132.581.24.829.24s.548-.108.829-.24a7.158 7.158 0 0 0 1.048-.625 11.777 11.777 0 0 0 2.517-2.453c1.678-2.195 3.061-5.513 2.465-9.99a1.541 1.541 0 0 0-1.044-1.263 62.467 62.467 0 0 0-2.887-.87C9.843.266 8.69 0 8 0zm0 5e-5c.69 0 1.843.265 2.928.56 1.11.3 2.229.655 2.887.87a1.54 1.54 0 0 1 1.044 1.262c.596 4.477-.787 7.795-2.465 9.99a11.775 11.775 0 0 1-2.517 2.453 7.159 7.159 0 0 1-1.048.625c-.28.132-.581.24-.829.24s-.548-.108-.829-.24a7.158 7.158 0 0 1-1.048-.625 11.777 11.777 0 0 1-2.517-2.453c-1.678-2.195-3.061-5.513-2.465-9.99a1.541 1.541 0 0 1 1.044-1.263 62.467 62.467 0 0 1 2.887-.87C6.157.266 7.31 0 8 0z"/>
+                    </svg>
+                  </div>
+                </div>
                 <h5 className="h6">Access Controls</h5>
                 <p className="small text-muted">Granular permissions and RBAC</p>
               </div>
             </Col>
             <Col xs={12} sm={6} md={3} className="mb-4">
               <div className="security-feature">
-                <div className="security-icon">📋</div>
+                <div className="security-icon">
+                  <div className="display-4 text-primary mb-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="currentColor" viewBox="0 0 16 16">
+                      <path d="M2.5 4A2.5 2.5 0 0 0 0 6.5v8A2.5 2.5 0 0 0 2.5 17h9a2.5 2.5 0 0 0 2.5-2.5v-4A2.5 2.5 0 0 0 11.5 6h-1A1.5 1.5 0 0 1 9 4.5h-1A1.5 1.5 0 0 0 6.5 6H5.5A1.5 1.5 0 0 1 4 4.5h-1z"/>
+                      <path d="M14 4.5v-.5a1 1 0 0 0-1-1H1a1 1 0 0 0-1 1v.5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2zM3 3h8a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5H3a.5.5 0 0 1-.5-.5v-1A.5.5 0 0 1 3 3z"/>
+                    </svg>
+                  </div>
+                </div>
                 <h5 className="h6">Compliance Ready</h5>
                 <p className="small text-muted">SOC 2, HIPAA, and more</p>
               </div>
@@ -322,7 +347,7 @@ function Home() {
             <Col xs={12} lg={8}>
               <h2 className="text-white mb-3">Ready to Transform Your Business Applications?</h2>
               <p className="text-white-50 mb-4">
-                Join hundreds of organizations that trust iTech Minus Cyber Matrix for secure, scalable, 
+                Join hundreds of organizations that trust iTech Minus Cyber Matrix for secure, scalable,
                 and compliant business solutions.
               </p>
               <Button as={Link} to="/contact" variant="warning" size="lg" className="fw-bold">

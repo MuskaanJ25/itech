@@ -34,15 +34,15 @@ function Migration() {
                 </Card.Header>
                 <Card.Body>
                   <p className="mb-3">
-                    Migrating critical business systems is complex and carries risk. Our proven 
+                    Migrating critical business systems is complex and carries risk. Our proven
                     methodologies and experienced team ensure your transition is seamless.
                   </p>
                   <ListGroup variant="flush">
-                    <ListGroup.Item>🎯 <strong>Proven Track Record:</strong> Successfully migrated hundreds of systems</ListGroup.Item>
-                    <ListGroup.Item>📋 <strong>Structured Approach:</strong> Phased migration with clear milestones</ListGroup.Item>
-                    <ListGroup.Item>🛡️ <strong>Risk Mitigation:</strong> Comprehensive testing and rollback procedures</ListGroup.Item>
-                    <ListGroup.Item>👥 <strong>Change Management:</strong> User training and adoption support</ListGroup.Item>
-                    <ListGroup.Item>📊 <strong>Post-Migration Support:</strong> Ongoing optimization and assistance</ListGroup.Item>
+                    <ListGroup.Item><strong>Proven Track Record:</strong> Successfully migrated hundreds of systems</ListGroup.Item>
+                    <ListGroup.Item><strong>Structured Approach:</strong> Phased migration with clear milestones</ListGroup.Item>
+                    <ListGroup.Item><strong>Risk Mitigation:</strong> Comprehensive testing and rollback procedures</ListGroup.Item>
+                    <ListGroup.Item><strong>Change Management:</strong> User training and adoption support</ListGroup.Item>
+                    <ListGroup.Item><strong>Post-Migration Support:</strong> Ongoing optimization and assistance</ListGroup.Item>
                   </ListGroup>
                 </Card.Body>
               </Card>
@@ -99,11 +99,11 @@ function Migration() {
                   </p>
                   <h5 className="h6 mb-3">What We Migrate</h5>
                   <ul className="small list-unstyled mb-3">
-                    <li className="mb-2">📄 Sites, libraries, and lists</li>
-                    <li className="mb-2">👥 User permissions and groups</li>
-                    <li className="mb-2">🔗 Workflows and forms</li>
-                    <li className="mb-2">📄 Content types and metadata</li>
-                    <li className="mb-2">🔍 Search configuration</li>
+                    <li className="mb-2">Sites, libraries, and lists</li>
+                    <li className="mb-2">User permissions and groups</li>
+                    <li className="mb-2">Workflows and forms</li>
+                    <li className="mb-2">Content types and metadata</li>
+                    <li className="mb-2">Search configuration</li>
                   </ul>
                   <Button href="/contact" variant="primary" size="sm">
                     Start Migration Assessment
@@ -121,11 +121,11 @@ function Migration() {
                   </p>
                   <h5 className="h6 mb-3">Upgrade Services</h5>
                   <ul className="small list-unstyled mb-3">
-                    <li className="mb-2">⬆️ Database attach upgrades</li>
-                    <li className="mb-2">🔄 Content migration and validation</li>
-                    <li className="mb-2">🧪 Compatibility testing</li>
-                    <li className="mb-2">📋 Custom solution upgrades</li>
-                    <li className="mb-2">🎯 Feature mapping and transition</li>
+                    <li className="mb-2">Database attach upgrades</li>
+                    <li className="mb-2">Content migration and validation</li>
+                    <li className="mb-2">Compatibility testing</li>
+                    <li className="mb-2">Custom solution upgrades</li>
+                    <li className="mb-2">Feature mapping and transition</li>
                   </ul>
                   <Button href="/contact" variant="primary" size="sm">
                     Plan Your Upgrade
@@ -186,32 +186,32 @@ function Migration() {
                 </Card.Header>
                 <Card.Body>
                   <p className="mb-4">
-                    We help organizations leverage Azure services to build scalable, secure, and 
+                    We help organizations leverage Azure services to build scalable, secure, and
                     cost-effective cloud applications that drive digital transformation.
                   </p>
                   <Row>
                     <Col xs={12} md={6} className="mb-4">
                       <h5 className="h6 mb-3">Replatform</h5>
                       <p className="small text-muted mb-2">
-                        Move applications to Azure with minimal changes, optimizing for cloud 
+                        Move applications to Azure with minimal changes, optimizing for cloud
                         infrastructure and services.
                       </p>
                       <ul className="small list-unstyled">
-                        <li>✓ Containerization with Docker</li>
-                        <li>✓ App Service migration</li>
-                        <li>✓ Database migration</li>
+                        <li>Containerization with Docker</li>
+                        <li>App Service migration</li>
+                        <li>Database migration</li>
                       </ul>
                     </Col>
                     <Col xs={12} md={6} className="mb-4">
                       <h5 className="h6 mb-3">Refactor</h5>
                       <p className="small text-muted mb-2">
-                        Re-architect applications to leverage cloud-native capabilities for 
+                        Re-architect applications to leverage cloud-native capabilities for
                         maximum benefit.
                       </p>
                       <ul className="small list-unstyled">
-                        <li>✓ Microservices architecture</li>
-                        <li>✓ Serverless functions</li>
-                        <li>✓ Azure PaaS services</li>
+                        <li>Microservices architecture</li>
+                        <li>Serverless functions</li>
+                        <li>Azure PaaS services</li>
                       </ul>
                     </Col>
                     <Col xs={12} md={6}>
@@ -220,9 +220,9 @@ function Migration() {
                         Modernize data platforms for better analytics, scalability, and performance.
                       </p>
                       <ul className="small list-unstyled">
-                        <li>✓ SQL Database migration</li>
-                        <li>✓ Data warehouse modernization</li>
-                        <li>✓ Analytics implementation</li>
+                        <li>SQL Database migration</li>
+                        <li>Data warehouse modernization</li>
+                        <li>Analytics implementation</li>
                       </ul>
                     </Col>
                     <Col xs={12} md={6}>
@@ -231,9 +231,9 @@ function Migration() {
                         Connect applications and data sources for seamless business processes.
                       </p>
                       <ul className="small list-unstyled">
-                        <li>✓ API integration</li>
-                        <li>✓ Event-driven architecture</li>
-                        <li>✓ Hybrid cloud connectivity</li>
+                        <li>API integration</li>
+                        <li>Event-driven architecture</li>
+                        <li>Hybrid cloud connectivity</li>
                       </ul>
                     </Col>
                   </Row>
@@ -245,11 +245,11 @@ function Migration() {
                   <div className="service-card">
                     <h5 className="h5 mb-2">Benefits of Azure</h5>
                     <ul className="small list-unstyled mb-0">
-                      <li className="mb-2">💰 Cost optimization</li>
-                      <li className="mb-2">📈 Scalability on demand</li>
-                      <li className="mb-2">🌍 Global reach</li>
-                      <li className="mb-2">🔒 Enterprise security</li>
-                      <li className="mb-2">🚀 Innovation capabilities</li>
+                      <li className="mb-2">Cost optimization</li>
+                      <li className="mb-2">Scalability on demand</li>
+                      <li className="mb-2">Global reach</li>
+                      <li className="mb-2">Enterprise security</li>
+                      <li className="mb-2">Innovation capabilities</li>
                     </ul>
                   </div>
                 </Col>
@@ -257,11 +257,11 @@ function Migration() {
                   <div className="service-card">
                     <h5 className="h5 mb-2">Our Expertise</h5>
                     <ul className="small list-unstyled mb-0">
-                      <li className="mb-2">✓ Certified Azure professionals</li>
-                      <li className="mb-2">✓ Proven migration frameworks</li>
-                      <li className="mb-2">✓ Industry best practices</li>
-                      <li className="mb-2">✓ Continuous support</li>
-                      <li className="mb-2">✓ Training and knowledge transfer</li>
+                      <li className="mb-2">Certified Azure professionals</li>
+                      <li className="mb-2">Proven migration frameworks</li>
+                      <li className="mb-2">Industry best practices</li>
+                      <li className="mb-2">Continuous support</li>
+                      <li className="mb-2">Training and knowledge transfer</li>
                     </ul>
                   </div>
                 </Col>
@@ -282,7 +282,7 @@ function Migration() {
             <Col xs={12} md={3} className="mb-4">
               <Card className="trust-card text-center">
                 <Card.Body>
-                  <div className="display-4 mb-3">1️⃣</div>
+                  <div className="display-4 mb-3 text-primary fw-bold">1</div>
                   <h5 className="h5 mb-2">Discovery</h5>
                   <p className="small text-muted mb-0">
                     Comprehensive assessment of current infrastructure, applications, and requirements.
@@ -293,7 +293,7 @@ function Migration() {
             <Col xs={12} md={3} className="mb-4">
               <Card className="trust-card text-center">
                 <Card.Body>
-                  <div className="display-4 mb-3">2️⃣</div>
+                  <div className="display-4 mb-3 text-primary fw-bold">2</div>
                   <h5 className="h5 mb-2">Planning</h5>
                   <p className="small text-muted mb-0">
                     Detailed migration plan with timelines, resource requirements, and risk assessment.
@@ -304,7 +304,7 @@ function Migration() {
             <Col xs={12} md={3} className="mb-4">
               <Card className="trust-card text-center">
                 <Card.Body>
-                  <div className="display-4 mb-3">3️⃣</div>
+                  <div className="display-4 mb-3 text-primary fw-bold">3</div>
                   <h5 className="h5 mb-2">Execution</h5>
                   <p className="small text-muted mb-0">
                     Carefully managed migration with testing, validation, and rollback readiness.
@@ -315,7 +315,7 @@ function Migration() {
             <Col xs={12} md={3} className="mb-4">
               <Card className="trust-card text-center">
                 <Card.Body>
-                  <div className="display-4 mb-3">4️⃣</div>
+                  <div className="display-4 mb-3 text-primary fw-bold">4</div>
                   <h5 className="h5 mb-2">Optimization</h5>
                   <p className="small text-muted mb-0">
                     Post-migration tuning, training, and continuous improvement to maximize value.
