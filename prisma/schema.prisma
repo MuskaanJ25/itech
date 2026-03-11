@@ -1,0 +1,19 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = "postgresql://user@localhost:5432/viadb?schema=public"
+}
+
+model Post {
+  id          Int      @id @default(autoincrement())
+  title       String
+  excerpt     String
+  content     String
+  author      String
+  category    String
+  publishedAt DateTime @default(now())
+  createdAt   DateTime @default(now())
+}
