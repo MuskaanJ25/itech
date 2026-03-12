@@ -1,0 +1,260 @@
+/* ITech Brand Theme - Mobile First */
+
+:root {
+  /* Brand Colors */
+  --itch-primary: #0f4c81;
+  --itch-primary-dark: #0a355c;
+  --itch-primary-light: #1864a8;
+  --itch-accent: #ffa726;
+  --itch-accent-light: #ffb74d;
+  --itch-success: #2e7d32;
+  --itch-text-dark: #1f2937;
+  --itch-text-muted: #6b7280;
+  --itch-text-light: #9ca3af;
+  --itch-bg-white: #ffffff;
+  --itch-bg-light: #f8fafc;
+  --itch-bg-lighter: #f1f5f9;
+  --itch-border: #e5e7eb;
+  
+  /* Spacing */
+  --itch-section-padding: 4rem 0;
+  --itch-mobile-padding: 3rem 0;
+  
+  /* Shadows */
+  --itch-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --itch-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --itch-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --itch-shadow-hover: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  
+  /* Transitions */
+  --itch-transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: var(--itch-text-dark);
+  background-color: var(--itch-bg-white);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--itch-primary);
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  letter-spacing: -0.01em;
+}
+
+h3 {
+  font-size: clamp(1.25rem, 3vw, 1.75rem);
+}
+
+p {
+  font-size: clamp(1rem, 2.5vw, 1.125rem);
+  color: var(--itch-text-muted);
+}
+
+a {
+  transition: var(--itch-transition);
+}
+
+/* Layout */
+.app-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* Section Styling */
+section {
+  padding: var(--itch-mobile-padding);
+}
+
+@media (min-width: 768px) {
+  section {
+    padding: var(--itch-section-padding);
+  }
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.section-header h2 {
+  margin-bottom: 1rem;
+}
+
+.section-header p {
+  max-width: 600px;
+  margin: 0 auto;
+  color: var(--itch-text-muted);
+}
+
+/* Card Styling */
+.card {
+  border: none;
+  border-radius: 12px;
+  background: var(--itch-bg-white);
+  box-shadow: var(--itch-shadow);
+  transition: var(--itch-transition);
+  overflow: hidden;
+}
+
+.card:hover {
+  box-shadow: var(--itch-shadow-hover);
+  transform: translateY(-4px);
+}
+
+.card-body {
+  padding: 1.5rem;
+}
+
+@media (min-width: 992px) {
+  .card-body {
+    padding: 2rem;
+  }
+}
+
+/* Buttons */
+.btn-primary {
+  background: linear-gradient(135deg, var(--itch-primary) 0%, var(--itch-primary-dark) 100%);
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  padding: 0.75rem 2rem;
+  transition: var(--itch-transition);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, var(--itch-primary-dark) 0%, var(--itch-primary) 100%);
+  transform: translateY(-2px);
+  box-shadow: var(--itch-shadow);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+.btn-accent {
+  background: linear-gradient(135deg, var(--itch-accent) 0%, var(--itch-accent-light) 100%);
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  padding: 0.75rem 2rem;
+  color: var(--itch-text-dark);
+  transition: var(--itch-transition);
+}
+
+.btn-accent:hover {
+  background: linear-gradient(135deg, var(--itch-accent-light) 0%, var(--itch-accent) 100%);
+  transform: translateY(-2px);
+  box-shadow: var(--itch-shadow);
+  color: var(--itch-text-dark);
+}
+
+/* Icons */
+.icon-box {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  margin-bottom: 1.25rem;
+  background: linear-gradient(135deg, var(--itch-bg-lighter) 0%, var(--itch-bg-light) 100%);
+  color: var(--itch-primary);
+}
+
+/* Stats */
+.stat-number {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--itch-primary) 0%, var(--itch-primary-light) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Hero Section */
+.hero-section {
+  background: linear-gradient(135deg, var(--itch-primary) 0%, var(--itch-primary-dark) 100%);
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  opacity: 0.5;
+}
+
+.hero-section h1 {
+  color: white;
+}
+
+.hero-section p {
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 600px;
+}
+
+/* Background Sections */
+.bg-light-alt {
+  background-color: var(--itch-bg-light);
+}
+
+/* Animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeInUp 0.6s ease-out forwards;
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Focus styles for keyboard navigation */
+:focus-visible {
+  outline: 2px solid var(--itch-primary);
+  outline-offset: 2px;
+}
